@@ -1,0 +1,11 @@
+--- a/zig/src/families/qwen27/prompt_memory.zig	2026-12-08 02:00:35
++++ b/zig/src/families/qwen27/prompt_memory.zig	2026-12-08 02:00:35
+@@ -5,7 +5,7 @@
+ const planning = @import("attention_plan.zig");
+ const Budget = @import("gdn_pool.zig").Budget;
+ 
+-pub const margin: usize = 8 << 30;
++pub const margin: usize = 1 << 30;
+ /// RAM a suggested wired limit leaves outside the GPU for macOS and other processes.
+ const floor: usize = 4 << 30;
+ 

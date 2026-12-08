@@ -1,0 +1,27 @@
+# Model weights and generated artifacts
+*.safetensors
+*.safetensors.index.json
+*.gguf
+*.mlx
+*.bin
+models/
+checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build and runtime artifacts
+TensorFold-*/
+zig-*/
+zig-out/
+.zig-cache/
+*.log
+*.pid
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
